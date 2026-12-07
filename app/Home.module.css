@@ -168,3 +168,13 @@
   .band p,.band .heading span,.band .index,.band .textLink,.band .email,.serviceLinks a { color: CanvasText; }
   .goldButton { background: ButtonFace; color: ButtonText; border: 1px solid ButtonText; }
 }
+
+/* Illustrative service photography; real client imagery stays in projects. */
+.serviceMedia {
+  position: relative;
+  aspect-ratio: 8 / 5;
+  margin-bottom: 1.375rem;
+  overflow: hidden;
+  background: #193438;
+}
+.serviceMedia img { object-fit: cover; object-position: center; }

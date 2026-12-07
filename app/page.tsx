@@ -38,16 +38,21 @@ function ProblemSection() {
   return (
     <section className={introStyles.section} aria-labelledby="ausgangslage-title" data-no-reveal>
       <div className={introStyles.inner}>
-        <p className={introStyles.eyebrow}><span aria-hidden="true">02 /</span> Dein Ausgangspunkt</p>
-        <h2 id="ausgangslage-title" className={introStyles.title}>
-          <span>Manchmal weißt du nur:</span> So wie jetzt soll es nicht bleiben.
-        </h2>
-        <ul className={introStyles.signals}>
-          <li>Die Website passt nicht mehr.</li>
-          <li>Dateien und Kalender liegen verteilt.</li>
-          <li>Neue digitale Möglichkeiten sind schwer einzuordnen.</li>
-        </ul>
-        <p className={introStyles.closing}>Du musst die Lösung noch nicht kennen.</p>
+        <div className={introStyles.copy}>
+          <p className={introStyles.eyebrow}><span aria-hidden="true">02 /</span> Dein Ausgangspunkt</p>
+          <h2 id="ausgangslage-title" className={introStyles.title}>
+            <span>Manchmal weißt du nur:</span> So wie jetzt soll es nicht bleiben.
+          </h2>
+          <ul className={introStyles.signals}>
+            <li>Die Website passt nicht mehr.</li>
+            <li>Dateien und Kalender liegen verteilt.</li>
+            <li>Neue digitale Möglichkeiten sind schwer einzuordnen.</li>
+          </ul>
+          <p className={introStyles.closing}>Du musst die Lösung noch nicht kennen.</p>
+        </div>
+        <div className={introStyles.image}>
+          <Image src="/startseite/ausgangspunkt.webp" alt="" fill sizes="(min-width: 1440px) 565px, (min-width: 900px) 44vw, 100vw" />
+        </div>
       </div>
     </section>
   );
@@ -63,6 +68,9 @@ function ServicesSection() {
           <article className={styles.serviceWebsite}>
             <p className={styles.index}>01 / Sichtbar werden</p>
             <h3>Websites &amp;<br />digitale Sichtbarkeit</h3>
+            <div className={styles.serviceMedia}>
+              <Image src="/startseite/website.webp" alt="" fill sizes="(min-width: 1440px) 635px, (min-width: 768px) 46vw, 100vw" />
+            </div>
             <p>Eine klare Website, die zeigt, wer du bist, was du anbietest und wie man dich erreicht.</p>
             <Link className={styles.textLink} href="/mini-site">Website-Angebot ansehen <ArrowRight size={19} aria-hidden="true" /></Link>
             <Link className={styles.textLink} href="/mini-site#bestehende-website">Bestehende Website verbessern <ArrowRight size={19} aria-hidden="true" /></Link>
@@ -76,6 +84,9 @@ function ServicesSection() {
           <article id="digitalbegleitung" className={styles.serviceDigital}>
             <p className={styles.index}>02 / Klarheit gewinnen</p>
             <h3>Digitalbegleitung</h3>
+            <div className={styles.serviceMedia}>
+              <Image src="/startseite/begleitung.webp" alt="" fill sizes="(min-width: 1440px) 635px, (min-width: 768px) 46vw, 100vw" />
+            </div>
             <p>Dateien, Kalender und Werkzeuge so ordnen, dass sie zu deiner Arbeit passen. Gemeinsam vereinfachen wir Strukturen und setzen sinnvolle Lösungen verständlich um.</p>
             <div id="digital-check" className={styles.check}>
               <h4>Der JaMoKo Digital-Check</h4>
