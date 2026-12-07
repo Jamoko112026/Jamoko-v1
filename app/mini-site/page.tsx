@@ -220,14 +220,23 @@ export default function JamokoWebsitePage() {
                 <dd>Termin anfragen, der Betrieb bestätigt persönlich</dd>
               </div>
             </dl>
-            <p>Schick uns den Link zu deiner Website und sag uns, wo deine Kunden hängen bleiben.</p>
-            <Link
-              href="/kontakt"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-center text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]"
-            >
-              Meinen Kundenweg besprechen
-              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-            </Link>
+            <p>
+              Schick mir deinen Website-Link und eine kurze WhatsApp-Sprachnachricht:
+              Was klappt auf deiner Seite nicht so, wie du es dir wünschst?
+              Ich schaue mir die Stelle an. Wenn klar ist, was zu tun ist, bekommst du ein Angebot.
+            </p>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+              <a
+                href="https://wa.me/4917682032127"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-center text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]"
+              >
+                <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+                Sprachnachricht per WhatsApp
+              </a>
+              <Link href="/kontakt" className="inline-flex min-h-12 items-center text-sm font-medium underline underline-offset-4">
+                Lieber das Kontaktformular nutzen
+              </Link>
+            </div>
           </div>
         </div>
       </section>
