@@ -187,6 +187,51 @@ export default function JamokoWebsitePage() {
         <p><Link href="/projekte/altonaer-reifendienst" className="underline underline-offset-4">Einblick in unsere Arbeit beim Altonaer Reifendienst</Link></p>
       </TextSection>
 
+      <section
+        id="praxisfall-terminbuchung"
+        aria-labelledby="praxisfall-terminbuchung-title"
+        className="scroll-mt-24 px-6 py-14 sm:px-8 md:py-20"
+      >
+        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[0.86fr_1.14fr]">
+          <div className="max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--jamoko-gold)]">
+              Aus der Praxis · Hausmeisterservice
+            </p>
+            <h2
+              id="praxisfall-terminbuchung-title"
+              className="mt-4 text-3xl font-light leading-tight text-jamoko-text sm:text-4xl"
+            >
+              Nicht jeder Termin sollte direkt buchbar sein.
+            </h2>
+          </div>
+          <div className="space-y-5 text-base leading-8 text-jamoko-text-dim">
+            <p>
+              Für einen Hausmeisterservice haben wir zwei Wege eingerichtet:
+              Eine kurze Rückfrage passt als Rückruf direkt in den Kalender.
+              Eine Fahrt zum Objekt muss der Betrieb erst abstimmen.
+            </p>
+            <dl className="grid gap-4 sm:grid-cols-2">
+              <div className="border-t border-white/10 pt-3">
+                <dt className="font-semibold text-jamoko-text">Rückruf</dt>
+                <dd>15 Minuten, direkt buchbar</dd>
+              </div>
+              <div className="border-t border-white/10 pt-3">
+                <dt className="font-semibold text-jamoko-text">Besichtigung</dt>
+                <dd>Termin anfragen, der Betrieb bestätigt persönlich</dd>
+              </div>
+            </dl>
+            <p>Schick uns den Link zu deiner Website und sag uns, wo deine Kunden hängen bleiben.</p>
+            <Link
+              href="/kontakt"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-center text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]"
+            >
+              Meinen Kundenweg besprechen
+              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <section className="border-y border-white/10 bg-white/[0.025] px-6 py-20 sm:px-8 md:py-28">
         <div className="mx-auto max-w-6xl">
           <SectionHeading
