@@ -33,3 +33,23 @@
   .eyebrow,.title span,.signals li,.closing { color: CanvasText; }
   .signals li { border-color: CanvasText; }
 }
+
+/* Editorial image alongside the customer's starting point. */
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0,1.15fr) minmax(0,1fr);
+  align-items: center;
+  gap: clamp(2rem,4vw,4rem);
+}
+.copy { min-width: 0; }
+.image { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #193438; }
+.image img { object-fit: cover; object-position: center; }
+@media(min-width:900px) and (max-width:1199px) {
+  .signals { grid-template-columns: 1fr; gap: .7rem; }
+}
+@media(min-width:768px) and (max-width:899px) {
+  .image { aspect-ratio: 16 / 9; }
+}
+@media(max-width:899px) {
+  .inner { grid-template-columns: minmax(0,1fr); gap: 1.75rem; }
+}
