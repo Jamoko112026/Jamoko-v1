@@ -85,173 +85,90 @@ const technicalResults = [
 
 export default function AltonaerReifendienstPage() {
   return (
-    // Keep the entire case study visible without viewport-triggered animations.
     <article data-no-reveal className="v3-page v3-case relative overflow-hidden">
-      <section className="px-6 py-16 sm:px-8 md:py-24">
+      <section className="v3-page-header px-6 py-10 sm:px-8 md:py-14">
         <div className="mx-auto max-w-6xl">
-          <Link href="/projekte" className="inline-flex min-h-11 items-center gap-2 text-sm text-jamoko-text/70 transition hover:text-jamoko-text">
-            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            Alle Projekte
+          <Link href="/projekte" className="inline-flex min-h-11 items-center gap-2 text-sm text-jamoko-text-dim hover:underline">
+            <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Alle Projekte
           </Link>
-          <p className="mt-8 text-xs font-semibold uppercase tracking-[0.2em] text-[var(--jamoko-gold)]">
-            Kundenprojekt · Hamburg-Altona
-          </p>
-          <h1 className="mt-5 max-w-4xl text-4xl font-light leading-tight text-jamoko-text sm:text-5xl md:text-6xl">
-            Altonaer Reifen&shy;dienst GmbH
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-8 text-jamoko-text/75">
-            Eine Werkstatt mit eigenem Charakter. Eine Website, die ihn zeigt –
-            mit der Graffiti-Garage als Ausgangspunkt, echten Fotos und klaren
-            Wegen zu Leistungen und Kontakt.
-          </p>
-          <p className="mt-5 text-sm leading-7 text-jamoko-text/70">
-            Unternehmenswebsite · Konzept, Gestaltung und Entwicklung durch JaMoKo
-          </p>
-          <a href={liveUrl} className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-sm font-semibold text-[#001821] transition hover:bg-[#efd49f]">
-            Live-Website ansehen
-            <ExternalLink className="h-4 w-4" aria-hidden="true" />
-          </a>
-          <figure className="mt-12">
-            <Image
-              src={`${imagePath}/graffiti-garage-aussenansicht-1448.webp`}
-              alt="Graffiti-Fassade des Altonaer Reifendienstes mit geöffnetem Garagentor in Hamburg-Altona"
-              width={1448}
-              height={1086}
-              priority
-              sizes="(min-width: 1216px) 1152px, (min-width: 640px) calc(100vw - 64px), calc(100vw - 48px)"
-              className="h-auto w-full rounded-3xl border border-white/10"
-            />
-            <figcaption className="mt-4 text-sm leading-6 text-jamoko-text-dim">
-              Die Graffiti-Garage am Wohlers Park – der sichtbare Bezugspunkt für den Webauftritt.
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section className="v3-paper border-y border-white/10 bg-white/[0.025] px-6 py-16 sm:px-8 md:py-24">
-        <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-2">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--jamoko-gold)]">Ausgangslage</p>
-            <h2 className="mt-4 text-3xl font-light leading-tight text-jamoko-text sm:text-4xl">Ein eigener Auftritt für den Betrieb.</h2>
-            <p className="mt-6 leading-8 text-jamoko-text/75">
-              Die Altonaer Reifendienst GmbH brauchte einen eigenständigen,
-              glaubwürdigen Webauftritt, der Werkstatt, Leistungen und Kontaktwege
-              klar vermittelt. Der Charakter des Betriebs sollte auch online erkennbar sein.
-            </p>
-          </div>
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--jamoko-gold)]">Ziel</p>
-            <h2 className="mt-4 text-3xl font-light leading-tight text-jamoko-text sm:text-4xl">Schnell verstehen, was wichtig ist.</h2>
-            <p className="mt-6 leading-8 text-jamoko-text/75">
-              Das Ziel: die Grundlage für lokale Auffindbarkeit schaffen,
-              Leistungen schnell erfassbar machen und die Nutzung unterwegs
-              erleichtern. Dazu eine Gestaltung, die zur Werkstatt und zu ihrem
-              Standort in Hamburg-Altona passt.
-            </p>
+          <div className="mt-3 grid items-center gap-6 lg:grid-cols-2 lg:gap-10">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--jamoko-gold)]">Kundenprojekt · Hamburg-Altona</p>
+              <h1 className="mt-4 text-4xl font-light leading-tight text-jamoko-text sm:text-5xl">Altonaer Reifen&shy;dienst GmbH</h1>
+              <p className="mt-4 max-w-prose text-lg leading-8 text-jamoko-text-dim">
+                Wer unterwegs nach der Werkstatt sucht, findet Öffnungszeiten, Telefonnummer und Route auf einen Blick. Das Foto der bunten Garage zeigt, wonach man vor Ort Ausschau halten kann.
+              </p>
+              <a href={liveUrl} className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-full bg-[#E5C58B] px-5 py-2 text-sm font-semibold text-[#001821] transition hover:bg-[#efd49f]">
+                Website des Reifendienstes ansehen <ExternalLink className="h-4 w-4" aria-hidden="true" />
+              </a>
+            </div>
+            <figure>
+              <Image
+                src={`${imagePath}/graffiti-garage-aussenansicht-1448.webp`}
+                alt="Graffiti-Fassade des Altonaer Reifendienstes mit geöffnetem Garagentor"
+                width={1448}
+                height={1086}
+                priority
+                sizes="(min-width: 1024px) 48vw, 100vw"
+                className="h-auto w-full rounded-3xl border border-white/10"
+              />
+              <figcaption className="mt-2 text-sm leading-6 text-jamoko-text-dim">Die Garage am Wohlers Park.</figcaption>
+            </figure>
           </div>
         </div>
       </section>
 
-      <section className="px-6 py-16 sm:px-8 md:py-24">
+      <section className="v3-paper px-6 py-9 sm:px-8 md:py-12">
         <div className="mx-auto max-w-6xl">
-          <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--jamoko-gold)]">Gestalterischer Bezug</p>
-            <h2 className="mt-4 text-3xl font-light leading-tight text-jamoko-text sm:text-4xl">Die Graffiti-Garage gibt den Ton an.</h2>
-            <p className="mt-6 leading-8 text-jamoko-text/75">
-              Die auffällige Fassade ist der Ausgangspunkt für Farben, Bildwelt
-              und Charakter der Kundenwebsite. Warme Orange-Akzente, dunkle
-              Flächen und eine markante Schrift greifen ihre direkte, lebendige
-              Wirkung auf. Das großflächige Garagenfoto macht den Ort schon beim
-              ersten Blick erkennbar.
-            </p>
-          </div>
-          <div className="mt-14 max-w-3xl">
-            <h2 className="text-3xl font-light leading-tight text-jamoko-text sm:text-4xl">Echte Werkstattfotos statt Stockbilder.</h2>
-            <p className="mt-6 leading-8 text-jamoko-text/75">
-              Die Bilder zeigen die Räume, die Arbeit und die Details vor Ort.
-              Sie geben einen konkreten Eindruck davon, was Besucherinnen und
-              Besucher in der Werkstatt erwartet.
-            </p>
-          </div>
-          <div className="mt-8 grid gap-6 md:grid-cols-3">
-            {workshopPhotos.map((photo) => (
-              <figure key={photo.file}>
-                <Image
-                  src={`${imagePath}/${photo.file}`}
-                  alt={photo.alt}
-                  width={1280}
-                  height={960}
-                  sizes="(min-width: 1216px) 368px, (min-width: 768px) 31vw, (min-width: 640px) calc(100vw - 64px), calc(100vw - 48px)"
-                  className="h-auto w-full rounded-3xl border border-white/10"
-                />
-                <figcaption className="mt-4 text-sm leading-6 text-jamoko-text-dim">{photo.caption}</figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="border-y border-white/10 bg-white/[0.025] px-6 py-16 sm:px-8 md:py-24">
-        <div className="mx-auto max-w-6xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--jamoko-gold)]">Umsetzung</p>
-          <h2 className="mt-4 max-w-3xl text-3xl font-light leading-tight text-jamoko-text sm:text-4xl">Von der ersten Frage bis zur Anfahrt.</h2>
-          <div className="mt-10 grid gap-6 lg:grid-cols-3">
+          <h2 className="text-3xl font-light text-jamoko-text">Was JaMoKo umgesetzt hat</h2>
+          <p className="mt-3 max-w-3xl leading-relaxed text-jamoko-text-dim">
+            Für den eigenen Webauftritt haben wir Konzept, Gestaltung und Entwicklung übernommen. Die Graffiti-Fassade lieferte die Farben, die Werkstatt die Fotos.
+          </p>
+          <ul className="v3-facts mt-5 grid gap-4 lg:grid-cols-3">
             {implementation.map((item) => (
-              <div key={item.title} className="v3-fact rounded-3xl border border-white/10 bg-white/[0.025] p-7">
-                <h3 className="text-xl font-medium text-jamoko-text">{item.title}</h3>
-                <p className="mt-4 leading-7 text-jamoko-text/75">{item.text}</p>
-              </div>
+              <li key={item.title} className="v3-fact rounded-2xl border border-white/10 p-5">
+                <h3 className="text-lg font-medium text-jamoko-text">{item.title}</h3>
+                <p className="mt-2 leading-relaxed text-jamoko-text-dim">{item.text}</p>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
-      <section className="px-6 py-16 sm:px-8 md:py-24">
-        <div className="mx-auto max-w-6xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--jamoko-gold)]">Technische Ergebnisse</p>
-          <h2 className="mt-4 max-w-3xl text-3xl font-light leading-tight text-jamoko-text sm:text-4xl">Weniger Bilddaten. Saubere Grundlagen.</h2>
-          <div className="mt-8 rounded-3xl border border-[#1AC7A4]/30 bg-[#1AC7A4]/[0.06] p-7 sm:p-9">
-            <p className="text-4xl font-light text-[var(--jamoko-teal)] sm:text-5xl">Rund 86 % kleiner</p>
-            <p className="mt-4 max-w-3xl leading-8 text-jamoko-text/80">
-              Die größten WebP-Varianten der acht verwendeten Fotos umfassen
-              zusammen rund 1,6 MB statt 11,5 MB für die Originaldateien.
-            </p>
-            <p className="mt-3 max-w-3xl text-sm leading-6 text-jamoko-text-dim">
-              Vergleich der Bilddateien der Kundenwebsite, nicht der gesamten
-              Seitengröße oder Ladezeit. Auf kleineren Bildschirmen können
-              kleinere Varianten ausgeliefert werden.
-            </p>
-          </div>
-          <div className="mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
-            {technicalResults.map((item) => (
-              <div key={item.title} className="border-t border-white/10 pt-6">
-                <h3 className="text-xl font-medium text-jamoko-text">{item.title}</h3>
-                <p className="mt-4 leading-7 text-jamoko-text/75">{item.text}</p>
-              </div>
-            ))}
-          </div>
-          <p className="mt-10 max-w-3xl border-t border-white/10 pt-6 leading-7 text-jamoko-text/75">
-            Zur technischen Qualitätssicherung wurden Build, Codeprüfung,
-            Browserdarstellung, Sitemap und robots.txt erfolgreich geprüft.
-          </p>
-        </div>
-      </section>
-
-      <section className="px-6 pb-20 sm:px-8 md:pb-28">
-        <div className="v3-callout mx-auto max-w-6xl rounded-[2rem] border border-[#E5C58B]/30 bg-[#E5C58B] px-7 py-12 text-[#001821] sm:px-10 md:py-16">
-          <h2 className="max-w-3xl text-3xl font-light leading-tight sm:text-4xl">Eine Website, die zu deinem Betrieb passt.</h2>
-          <p className="mt-5 max-w-2xl leading-8 text-[#001821]/75">
-            Schau dir das Kundenprojekt an. Wenn du deinen eigenen Betrieb
-            online klarer zeigen möchtest, sprechen wir über einen passenden Auftritt.
-          </p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
-            <Link href="/kontakt" className="inline-flex min-h-12 items-center gap-3 rounded-full bg-calm-navy px-7 py-4 text-sm font-medium text-jamoko-text transition hover:-translate-y-0.5">
-              Website anfragen <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-            <a href={liveUrl} className="inline-flex min-h-12 items-center gap-2 text-sm font-semibold underline underline-offset-4">
-              Live-Website ansehen <ExternalLink className="h-4 w-4" aria-hidden="true" />
-            </a>
-          </div>
+      <section className="px-6 py-9 sm:px-8 md:py-12">
+        <div className="mx-auto max-w-6xl space-y-3">
+          <h2 className="mb-4 text-3xl font-light text-jamoko-text">Einblicke ins Projekt</h2>
+          <details className="rounded-2xl border border-white/15 p-5">
+            <summary className="cursor-pointer font-semibold text-jamoko-text">Drei Fotos aus der Werkstatt</summary>
+            <div className="mt-5 grid gap-4 sm:grid-cols-3">
+              {workshopPhotos.map((photo) => (
+                <figure key={photo.file}>
+                  <Image src={`${imagePath}/${photo.file}`} alt={photo.alt} width={1280} height={960} sizes="(min-width: 640px) 32vw, 100vw" className="h-auto w-full rounded-2xl border border-white/10" />
+                  <figcaption className="mt-2 text-sm text-jamoko-text-dim">{photo.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </details>
+          <details className="rounded-2xl border border-white/15 p-5">
+            <summary className="cursor-pointer font-semibold text-jamoko-text">Technische Details und Bildvergleich</summary>
+            <div className="mt-4">
+              <p className="text-lg font-semibold text-[var(--jamoko-teal)]">Acht Bilddateien zusammen rund 86 % kleiner</p>
+              <p className="mt-2 max-w-3xl leading-relaxed text-jamoko-text-dim">
+                Die größten WebP-Varianten der acht verwendeten Fotos umfassen zusammen rund 1,6 MB statt 11,5 MB für die Originaldateien. Das ist ein Vergleich der Bilddateien, keine Messung der Ladezeit oder der gesamten Seitengröße.
+              </p>
+              <ul className="mt-4 grid gap-4 md:grid-cols-2">
+                {technicalResults.map((item) => (
+                  <li key={item.title} className="border-t border-white/10 pt-3">
+                    <h3 className="font-medium text-jamoko-text">{item.title}</h3>
+                    <p className="mt-1 text-sm leading-6 text-jamoko-text-dim">{item.text}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </details>
+          <Link href="/kontakt" className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-full bg-[#E5C58B] px-5 py-2 text-sm font-semibold text-[#001821]">
+            Eigene Website besprechen <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
         </div>
       </section>
     </article>

@@ -72,8 +72,9 @@ export function ContactForm() {
         />
       </label>
 
-      <p className="mt-5 text-sm leading-6 text-calm-muted">
-        Alternativ direkt per E-Mail an{" "}
+      <p id="kontakt-entwurf-hinweis" className="mt-5 text-sm leading-6 text-calm-muted">
+        Deine E-Mail-App öffnet einen Entwurf. Du prüfst ihn und schickst ihn selbst ab.
+        Wenn sich kein Entwurf öffnet, kannst du direkt schreiben:{" "}
         <a
           className="font-medium text-[var(--jamoko-gold)] underline-offset-4 hover:underline"
           href="mailto:moin@jamoko.de"
@@ -84,10 +85,11 @@ export function ContactForm() {
 
       <button
         type="submit"
+        aria-describedby="kontakt-entwurf-hinweis"
         className="mt-7 inline-flex items-center gap-2 rounded-md bg-calm-gold px-5 py-3 text-sm font-semibold text-[#001821] transition hover:bg-calm-green"
       >
         <Send className="h-4 w-4" aria-hidden="true" />
-        Nachricht vorbereiten
+        E-Mail-Entwurf öffnen
       </button>
     </form>
   );

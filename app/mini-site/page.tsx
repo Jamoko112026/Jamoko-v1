@@ -3,11 +3,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import {
   ArrowRight,
-  CheckCircle2,
-  HeartHandshake,
   MessageCircle,
-  Store,
-  Wrench,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -32,75 +28,6 @@ export const metadata: Metadata = {
     ],
   },
 };
-
-const audiences = [
-  {
-    title: "Lokale Unternehmen",
-    text: "Für Betriebe, die ihr Angebot verständlich zeigen und direkt erreichbar sein möchten.",
-    icon: Store,
-  },
-  {
-    title: "Handwerk",
-    text: "Für gute Arbeit, die online genauso klar und vertrauenswürdig wirken soll.",
-    icon: Wrench,
-  },
-  {
-    title: "Selbstständige",
-    text: "Für persönliche Arbeit, bei der Angebot, Haltung und Kontakt zusammenpassen müssen.",
-    icon: HeartHandshake,
-  },
-];
-
-const includedItems = [
-  "Persönliches Kennenlernen",
-  "Strukturiertes Onboarding",
-  "Seiten- und Inhaltsstruktur",
-  "Individuelles Design passend zu deinem Betrieb",
-  "Unterstützung bei Struktur und Texten",
-  "Umsetzung bis zu 5 Inhaltsseiten",
-  "Responsive Darstellung für Smartphone, Tablet und Desktop",
-  "Kontaktmöglichkeiten und wichtige Unternehmensinformationen",
-  "Technische SEO-Grundlagen",
-  "Seitentitel und Meta-Descriptions",
-  "Technische Einbindung von Impressum und Datenschutz",
-  "Veröffentlichung",
-  "Übergabe",
-  "Abschließende Qualitätsprüfung",
-];
-
-const processSteps = [
-  {
-    title: "Zuhören",
-    text: "Du erzählst uns, wie dein Betrieb wirklich funktioniert.",
-  },
-  {
-    title: "Sortieren",
-    text: "Wir finden heraus, was deine Kunden verstehen müssen.",
-  },
-  {
-    title: "Umsetzen",
-    text: "Wir bauen daraus eine klare Website, die zu deinem Betrieb passt.",
-  },
-];
-
-const offerDetails = [
-  {
-    title: "Bis zu 5 Inhaltsseiten",
-    text: "Genug Raum für Angebot, Vertrauen, Kontakt und wichtige Informationen.",
-  },
-  {
-    title: "2–3 Wochen",
-    text: "In der Regel nach vollständigem Onboarding.",
-  },
-  {
-    title: "1 Korrekturrunde",
-    text: "Eine gebündelte Korrekturrunde ist im Angebot enthalten.",
-  },
-  {
-    title: "Klare Zahlung",
-    text: "50 % zum Start · 50 % zum Abschluss",
-  },
-];
 
 function SectionHeading({
   eyebrow,
@@ -128,7 +55,7 @@ function SectionHeading({
 
 function AnfrageVorschau() {
   return (
-    <figure className="relative mt-7 overflow-hidden rounded-3xl bg-[#102c35] p-5 text-[#f4f4e8] sm:p-6">
+    <figure className="relative overflow-hidden rounded-3xl bg-[#102c35] p-5 text-[#f4f4e8] sm:p-6">
       <svg
         aria-hidden="true"
         viewBox="0 0 360 260"
@@ -173,14 +100,16 @@ function TextSection({
   children: ReactNode;
 }) {
   return (
-    <section id="bestehende-website" className="scroll-mt-24 v3-paper px-6 py-20 sm:px-8 md:py-28">
-      <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[0.86fr_1.14fr] lg:items-start">
-        <div>
+    <section id="bestehende-website" className="scroll-mt-24 v3-paper px-6 py-10 sm:px-8 md:py-16">
+      <div className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-[0.86fr_1.14fr] lg:items-start lg:gap-x-12">
+        <div className="lg:col-start-1 lg:row-start-1">
           <SectionHeading eyebrow={eyebrow} title={title} />
-          <AnfrageVorschau />
         </div>
-        <div className="space-y-5 text-base leading-8 text-jamoko-text-dim">
+        <div className="space-y-4 text-base leading-7 text-jamoko-text-dim lg:col-start-2 lg:row-start-1 lg:row-span-2">
           {children}
+        </div>
+        <div className="lg:col-start-1 lg:row-start-2">
+          <AnfrageVorschau />
         </div>
       </div>
     </section>
@@ -190,7 +119,7 @@ function TextSection({
 export default function JamokoWebsitePage() {
   return (
     <div className="v3-page relative overflow-hidden">
-      <section className="v3-page-header px-6 py-16 sm:px-8 md:py-24">
+      <section className="v3-page-header px-6 py-10 sm:px-8 md:py-16">
         <div className="mx-auto max-w-6xl">
           <div className="max-w-3xl">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--jamoko-gold)]">
@@ -205,7 +134,7 @@ export default function JamokoWebsitePage() {
             <p className="mt-6 max-w-2xl text-lg leading-8 text-jamoko-text-dim">
               Wir bauen Websites für kleine Betriebe. Wenn du schon eine hast, schauen wir zuerst, was sich gezielt verbessern lässt: vom Kontakt auf dem Handy bis zur Anfrage, die im richtigen Postfach ankommt.
             </p>
-            <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
               <Link
                 href="#bestehende-website"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]"
@@ -229,12 +158,7 @@ export default function JamokoWebsitePage() {
           Das Formular klappt nicht? Kunden finden am Handy die Telefonnummer nicht? Oder sie halten eine Terminanfrage für eine feste Buchung? Dafür brauchst du nicht gleich eine neue Website.
         </p>
         <p>
-          Wir klären einen konkreten Weg, vereinbaren Umfang und Preis und prüfen nach der Änderung, ob Kunden am Handy bis zum richtigen Kontakt kommen. Du erfährst, was sich geändert hat und wie du es weiter pflegst.
-        </p>
-        <p>
-          Schick mir deinen Website-Link und eine kurze WhatsApp-Sprachnachricht:
-          Was klappt auf deiner Seite nicht so, wie du es dir wünschst?
-          Ich schaue mir die Stelle an. Wenn klar ist, was zu tun ist, bekommst du ein Angebot.
+          Schick mir den Link und eine kurze Sprachnachricht: Wo kommen deine Kunden nicht weiter? Wir klären Umfang und Preis vorab. Nach der Änderung testen wir den Weg am Handy und zeigen dir, wie du ihn pflegst.
         </p>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <a
@@ -251,206 +175,41 @@ export default function JamokoWebsitePage() {
         <p><Link href="/projekte/altonaer-reifendienst" className="underline underline-offset-4">Einblick in unsere Arbeit beim Altonaer Reifendienst</Link></p>
       </TextSection>
 
-      <section
-        id="praxisfall-terminbuchung"
-        aria-labelledby="praxisfall-terminbuchung-title"
-        className="scroll-mt-24 px-6 py-14 sm:px-8 md:py-20"
-      >
-        <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[0.86fr_1.14fr]">
-          <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--jamoko-gold)]">
-              Aus der Praxis · Hausmeisterservice
-            </p>
-            <h2
-              id="praxisfall-terminbuchung-title"
-              className="mt-4 text-3xl font-light leading-tight text-jamoko-text sm:text-4xl"
-            >
-              Nicht jeder Termin sollte direkt buchbar sein.
-            </h2>
-          </div>
-          <div className="space-y-5 text-base leading-8 text-jamoko-text-dim">
-            <p>
-              Für einen Hausmeisterservice haben wir zwei Wege eingerichtet:
-              Eine kurze Rückfrage passt als Rückruf direkt in den Kalender.
-              Eine Fahrt zum Objekt muss der Betrieb erst abstimmen.
-            </p>
-            <dl className="grid gap-4 sm:grid-cols-2">
-              <div className="border-t border-white/10 pt-3">
-                <dt className="font-semibold text-jamoko-text">Rückruf</dt>
-                <dd>15 Minuten, direkt buchbar</dd>
-              </div>
-              <div className="border-t border-white/10 pt-3">
-                <dt className="font-semibold text-jamoko-text">Besichtigung</dt>
-                <dd>Termin anfragen, der Betrieb bestätigt persönlich</dd>
-              </div>
-            </dl>
-
-          </div>
-        </div>
-      </section>
-
-      <section className="border-y border-white/10 bg-white/[0.025] px-6 py-20 sm:px-8 md:py-28">
+      <section id="praxisfall-terminbuchung" className="scroll-mt-24 px-6 py-10 sm:px-8 md:py-14">
         <div className="mx-auto max-w-6xl">
+          <details className="group rounded-2xl border border-white/10 bg-white/[0.025]">
+            <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-medium text-jamoko-text marker:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--jamoko-teal)] [&::-webkit-details-marker]:hidden">
+              <span><span className="block text-xs font-semibold uppercase tracking-[0.16em] text-[var(--jamoko-gold)]">Praxisbeispiel</span> Rückruf direkt buchen, Besichtigung erst anfragen</span>
+              <span aria-hidden="true" className="text-xl transition-transform group-open:rotate-45">+</span>
+            </summary>
+            <div className="space-y-3 px-5 pb-5 text-base leading-7 text-jamoko-text-dim">
+              <p>Für einen Hausmeisterservice haben wir zwei Wege eingerichtet: Ein kurzer Rückruf passt direkt in den Kalender. Eine Fahrt zum Objekt stimmt der Betrieb erst ab.</p>
+              <dl className="grid gap-3 sm:grid-cols-2">
+                <div><dt className="font-semibold text-jamoko-text">Rückruf</dt><dd>15 Minuten, direkt buchbar</dd></div>
+                <div><dt className="font-semibold text-jamoko-text">Besichtigung</dt><dd>Termin anfragen, der Betrieb bestätigt persönlich</dd></div>
+              </dl>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section id="neue-website" className="scroll-mt-24 v3-paper px-6 py-10 sm:px-8 md:py-16">
+        <div className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-[0.86fr_1.14fr] lg:gap-x-12">
           <SectionHeading
-            eyebrow="Für wen"
-            title="Für lokale Betriebe, Handwerker und Selbstständige"
-            intro="Für Unternehmen, die ihre Arbeit klar zeigen und den nächsten Schritt einfach machen möchten."
+            eyebrow="Neubau"
+            title="Eine neue Website für deinen Betrieb"
+            intro="Für kleine Betriebe, Handwerk und Selbstständige. Wir planen den Inhalt, setzen die Website um und übergeben sie dir."
           />
-
-          <div className="v3-facts mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {audiences.map(({ title, text, icon: Icon }) => (
-              <article
-                key={title}
-                className="v3-fact rounded-3xl border border-white/10 bg-white/[0.025] p-7"
-              >
-                <span className="v3-icon flex h-11 w-11 items-center justify-center rounded-2xl border border-[#1AC7A4]/20 bg-[#1AC7A4]/5 text-[var(--jamoko-teal)]">
-                  <Icon className="h-5 w-5" aria-hidden="true" />
-                </span>
-                <h2 className="mt-8 text-lg font-medium text-jamoko-text">
-                  {title}
-                </h2>
-                <p className="mt-3 text-sm leading-relaxed text-jamoko-text-dim">
-                  {text}
-                </p>
-              </article>
-            ))}
+          <div className="space-y-4 text-base leading-7 text-jamoko-text-dim">
+            <p className="text-3xl font-light text-jamoko-text">ab 1.490 €</p>
+            <p>Bis zu 5 Inhaltsseiten und eine gebündelte Korrekturrunde. Den vollständigen Umfang, die Dauer und die Zahlungsbedingungen findest du bei den Preisen.</p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+              <Link href="/kontakt" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-center text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]">
+                Kostenlos kennenlernen <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link href="/preise#neue-website-preis" className="inline-flex min-h-12 items-center text-sm font-medium underline underline-offset-4">Leistungsumfang und Konditionen</Link>
+            </div>
           </div>
-        </div>
-      </section>
-
-      <section id="neue-website" className="scroll-mt-24 px-6 py-20 sm:px-8 md:py-28">
-        <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
-          <SectionHeading
-            eyebrow="Leistungsumfang"
-            title="Was eine neue Website enthält"
-            intro="Der Standardumfang ist klar definiert und auf einen ruhigen, verständlichen Auftritt ausgerichtet."
-          />
-          <div className="v3-list rounded-3xl border border-white/10 bg-white/[0.025] p-7 sm:p-8">
-            <ul className="space-y-4">
-              {includedItems.map((item) => (
-                <li key={item} className="flex gap-3 text-sm text-jamoko-text-dim">
-                  <CheckCircle2
-                    className="mt-0.5 h-4 w-4 shrink-0 text-[var(--jamoko-teal)]"
-                    aria-hidden="true"
-                  />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-y border-white/10 bg-white/[0.025] px-6 py-20 sm:px-8 md:py-28">
-        <div className="mx-auto max-w-6xl">
-          <SectionHeading
-            eyebrow="Arbeitsweise"
-            title="Zuhören. Sortieren. Umsetzen."
-            intro="Drei klare Schritte führen von deinem Wissen über den Betrieb zu einer Website, die deine Kunden verstehen."
-          />
-
-          <div className="v3-facts mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {processSteps.map((step, index) => (
-              <article
-                key={step.title}
-                className="v3-fact rounded-3xl border border-white/10 bg-white/[0.025] p-7"
-              >
-                <div className="mb-10">
-                  <span className="text-sm tracking-[0.2em] text-[var(--jamoko-gold)]">
-                    0{index + 1}
-                  </span>
-                </div>
-                <h2 className="text-xl font-medium text-jamoko-text">
-                  {step.title}
-                </h2>
-                <p className="mt-4 text-sm leading-relaxed text-jamoko-text-dim">
-                  {step.text}
-                </p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="px-6 py-20 sm:px-8 md:py-28">
-        <div className="mx-auto max-w-6xl">
-          <SectionHeading
-            eyebrow="Angebot"
-            title="JaMoKo Website"
-            intro="Ein klarer Rahmen für lokale Betriebe, Handwerker und Selbstständige."
-          />
-          <p className="mt-8 text-4xl font-light text-[var(--jamoko-gold)] sm:text-5xl">
-            ab 1.490 €
-          </p>
-
-          <div className="v3-facts mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {offerDetails.map((detail) => (
-              <article
-                key={detail.title}
-                className="v3-fact rounded-3xl border border-white/10 bg-white/[0.025] p-7"
-              >
-                <h2 className="text-xl font-medium text-jamoko-text">
-                  {detail.title}
-                </h2>
-                <p className="mt-3 text-sm leading-relaxed text-jamoko-text-dim">
-                  {detail.text}
-                </p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="border-y border-white/10 bg-white/[0.025] px-6 py-20 sm:px-8 md:py-28">
-        <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
-          <SectionHeading
-            eyebrow="Zusätzlicher Bedarf"
-            title="Wenn dein Projekt mehr braucht"
-            intro="Manche Vorhaben gehen über den klar definierten Standardumfang hinaus."
-          />
-          <div className="space-y-6 text-base leading-8 text-jamoko-text-dim">
-            <p>
-              Shops, komplexe Buchungssysteme, individuelle Web-Apps,
-              umfangreiche Migrationen oder laufende Betreuung besprechen wir
-              separat vor Projektstart.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="px-6 py-16 sm:px-8 md:py-24">
-        <div className="mx-auto max-w-6xl">
-          <blockquote className="rounded-[2rem] border border-[#E5C58B]/30 bg-[#E5C58B]/[0.07] px-7 py-12 sm:px-10 md:px-14 md:py-16">
-            <p className="max-w-4xl text-3xl font-light leading-tight text-jamoko-text sm:text-4xl md:text-5xl">
-              Deine Arbeit verdient einen Auftritt,
-            </p>
-            <p className="mt-8 max-w-3xl text-3xl font-light leading-tight text-[var(--jamoko-gold)] sm:text-4xl md:text-5xl">
-              der sie klar und ehrlich zeigt.
-            </p>
-          </blockquote>
-        </div>
-      </section>
-
-      <section className="px-6 pb-20 sm:px-8 md:pb-28">
-        <div className="v3-callout mx-auto max-w-6xl rounded-[2rem] border border-[#E5C58B]/30 bg-[#E5C58B] px-7 py-12 text-[#001821] sm:px-10 md:py-16">
-          <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#001821]/55">
-            Kennenlernen
-          </p>
-          <h2 className="mt-4 max-w-3xl text-3xl font-light leading-tight sm:text-4xl">
-            Kostenlos kennenlernen
-          </h2>
-          <p className="mt-5 max-w-2xl leading-relaxed text-[#001821]/65">
-            In einem kurzen Gespräch klären wir, was dein Betrieb braucht und
-            ob die JaMoKo Website der richtige nächste Schritt ist.
-          </p>
-          <Link
-            href="/kontakt"
-            className="mt-8 inline-flex items-center gap-3 rounded-full bg-calm-navy px-7 py-4 text-sm font-medium text-jamoko-text transition hover:-translate-y-0.5"
-          >
-            <MessageCircle className="h-4 w-4" aria-hidden="true" />
-            Kostenlos kennenlernen
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
         </div>
       </section>
     </div>
