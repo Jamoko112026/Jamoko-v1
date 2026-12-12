@@ -163,15 +163,20 @@ export default function JamokoWebsitePage() {
               </span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-jamoko-text-dim">
-              Wir gestalten neue Websites für kleine Betriebe und überarbeiten bestehende Seiten. Gemeinsam schauen wir, was deine Kunden finden oder erledigen möchten.
+              Wir bauen Websites für kleine Betriebe. Wenn du schon eine hast, schauen wir zuerst, was sich gezielt verbessern lässt: vom Kontakt auf dem Handy bis zur Anfrage, die im richtigen Postfach ankommt.
             </p>
-            <Link
-              href="/kontakt"
-              className="mt-9 inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]"
-            >
-              Kostenlos kennenlernen
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <Link
+                href="#bestehende-website"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]"
+              >
+                Bestehende Website verbessern
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link href="#neue-website" className="inline-flex min-h-12 items-center text-sm font-medium underline underline-offset-4">
+                Neue Website planen
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -181,9 +186,28 @@ export default function JamokoWebsitePage() {
         title="Bestehende Website verbessern"
       >
         <p>
-          Deine Kunden rufen an, weil sie eine Leistung oder den Weg zur Anfrage auf deiner Seite nicht finden? Zeig uns die Stelle. Wir prüfen, was sich auf deiner vorhandenen Website ändern lässt, und vereinbaren Umfang und Preis vor der Umsetzung.
+          Das Formular klappt nicht? Kunden finden am Handy die Telefonnummer nicht? Oder sie halten eine Terminanfrage für eine feste Buchung? Dafür brauchst du nicht gleich eine neue Website.
         </p>
-        <p><Link href="/kontakt" className="underline underline-offset-4">Überarbeitung anfragen</Link></p>
+        <p>
+          Wir klären einen konkreten Weg, vereinbaren Umfang und Preis und prüfen nach der Änderung, ob Kunden am Handy bis zum richtigen Kontakt kommen. Du erfährst, was sich geändert hat und wie du es weiter pflegst.
+        </p>
+        <p>
+          Schick mir deinen Website-Link und eine kurze WhatsApp-Sprachnachricht:
+          Was klappt auf deiner Seite nicht so, wie du es dir wünschst?
+          Ich schaue mir die Stelle an. Wenn klar ist, was zu tun ist, bekommst du ein Angebot.
+        </p>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+          <a
+            href="https://wa.me/4917682032127"
+            className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-center text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]"
+          >
+            <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+            Sprachnachricht per WhatsApp
+          </a>
+          <Link href="/kontakt" className="inline-flex min-h-12 items-center text-sm font-medium underline underline-offset-4">
+            Lieber das Kontaktformular nutzen
+          </Link>
+        </div>
         <p><Link href="/projekte/altonaer-reifendienst" className="underline underline-offset-4">Einblick in unsere Arbeit beim Altonaer Reifendienst</Link></p>
       </TextSection>
 
@@ -220,23 +244,7 @@ export default function JamokoWebsitePage() {
                 <dd>Termin anfragen, der Betrieb bestätigt persönlich</dd>
               </div>
             </dl>
-            <p>
-              Schick mir deinen Website-Link und eine kurze WhatsApp-Sprachnachricht:
-              Was klappt auf deiner Seite nicht so, wie du es dir wünschst?
-              Ich schaue mir die Stelle an. Wenn klar ist, was zu tun ist, bekommst du ein Angebot.
-            </p>
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-              <a
-                href="https://wa.me/4917682032127"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-center text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]"
-              >
-                <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
-                Sprachnachricht per WhatsApp
-              </a>
-              <Link href="/kontakt" className="inline-flex min-h-12 items-center text-sm font-medium underline underline-offset-4">
-                Lieber das Kontaktformular nutzen
-              </Link>
-            </div>
+
           </div>
         </div>
       </section>
@@ -270,7 +278,7 @@ export default function JamokoWebsitePage() {
         </div>
       </section>
 
-      <section className="px-6 py-20 sm:px-8 md:py-28">
+      <section id="neue-website" className="scroll-mt-24 px-6 py-20 sm:px-8 md:py-28">
         <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
           <SectionHeading
             eyebrow="Leistungsumfang"
