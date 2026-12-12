@@ -126,6 +126,43 @@ function SectionHeading({
   );
 }
 
+function AnfrageVorschau() {
+  return (
+    <figure className="relative mt-7 overflow-hidden rounded-3xl bg-[#102c35] p-5 text-[#f4f4e8] sm:p-6">
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 360 260"
+        preserveAspectRatio="xMidYMid slice"
+        className="pointer-events-none absolute inset-0 h-full w-full text-[#e5c58b] opacity-[0.18]"
+        fill="none"
+      >
+        <path d="M-25 46H149Q186 46 186 84V147Q186 183 223 183H390" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 7" />
+        <path d="M-20 66H132Q159 66 159 99V163Q159 205 208 205H390" stroke="currentColor" strokeWidth="0.8" />
+        <circle cx="186" cy="147" r="13" stroke="currentColor" />
+        <circle cx="186" cy="147" r="25" stroke="currentColor" />
+      </svg>
+      <div className="relative">
+        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#e5c58b]">
+          So kann der Anfrageweg aussehen
+        </p>
+        <ol className="space-y-4">
+          <li className="rounded-2xl border border-[#547078] bg-[#193842] p-4">
+            <p className="text-sm font-semibold text-[#e5c58b]">1. Auf der Website</p>
+            <p className="mt-1 text-[15px] leading-6">„Könnt ihr euch meine klemmende Haustür ansehen?“</p>
+          </li>
+          <li className="rounded-2xl border border-[#547078] bg-[#193842] p-4">
+            <p className="text-sm font-semibold text-[#e5c58b]">2. Im Betrieb</p>
+            <p className="mt-1 text-[15px] leading-6">Die Anfrage landet beim Service. Das Team weiß, wer sich meldet.</p>
+          </li>
+        </ol>
+        <figcaption className="mt-4 text-xs leading-5 text-[#d0ddd9]">
+          Beispielansicht. Der Weg richtet sich danach, wie dein Betrieb arbeitet.
+        </figcaption>
+      </div>
+    </figure>
+  );
+}
+
 function TextSection({
   eyebrow,
   title,
@@ -138,7 +175,10 @@ function TextSection({
   return (
     <section id="bestehende-website" className="scroll-mt-24 v3-paper px-6 py-20 sm:px-8 md:py-28">
       <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[0.86fr_1.14fr] lg:items-start">
-        <SectionHeading eyebrow={eyebrow} title={title} />
+        <div>
+          <SectionHeading eyebrow={eyebrow} title={title} />
+          <AnfrageVorschau />
+        </div>
         <div className="space-y-5 text-base leading-8 text-jamoko-text-dim">
           {children}
         </div>
