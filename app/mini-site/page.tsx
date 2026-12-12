@@ -3,7 +3,6 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import {
   ArrowRight,
-  CheckCircle2,
   MessageCircle,
 } from "lucide-react";
 
@@ -29,23 +28,6 @@ export const metadata: Metadata = {
     ],
   },
 };
-
-const includedItems = [
-  "Persönliches Kennenlernen",
-  "Strukturiertes Onboarding",
-  "Seiten- und Inhaltsstruktur",
-  "Individuelles Design passend zu deinem Betrieb",
-  "Unterstützung bei Struktur und Texten",
-  "Umsetzung bis zu 5 Inhaltsseiten",
-  "Responsive Darstellung für Smartphone, Tablet und Desktop",
-  "Kontaktmöglichkeiten und wichtige Unternehmensinformationen",
-  "Technische SEO-Grundlagen",
-  "Seitentitel und Meta-Descriptions",
-  "Technische Einbindung von Impressum und Datenschutz",
-  "Veröffentlichung",
-  "Übergabe",
-  "Abschließende Qualitätsprüfung",
-];
 
 function SectionHeading({
   eyebrow,
@@ -220,29 +202,13 @@ export default function JamokoWebsitePage() {
           />
           <div className="space-y-4 text-base leading-7 text-jamoko-text-dim">
             <p className="text-3xl font-light text-jamoko-text">ab 1.490 €</p>
-            <p>Bis zu 5 Inhaltsseiten, eine gebündelte Korrekturrunde. In der Regel 2–3 Wochen nach vollständigem Onboarding. 50 % zum Start, 50 % zum Abschluss.</p>
+            <p>Bis zu 5 Inhaltsseiten und eine gebündelte Korrekturrunde. Den vollständigen Umfang, die Dauer und die Zahlungsbedingungen findest du bei den Preisen.</p>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
               <Link href="/kontakt" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-center text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]">
                 Kostenlos kennenlernen <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
-              <Link href="/preise" className="inline-flex min-h-12 items-center text-sm font-medium underline underline-offset-4">Alle Preise ansehen</Link>
+              <Link href="/preise#neue-website-preis" className="inline-flex min-h-12 items-center text-sm font-medium underline underline-offset-4">Leistungsumfang und Konditionen</Link>
             </div>
-            <details className="group rounded-2xl border border-white/10 bg-white/[0.025]">
-              <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-medium text-jamoko-text marker:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--jamoko-teal)] [&::-webkit-details-marker]:hidden">
-                Was ist enthalten? <span aria-hidden="true" className="text-xl transition-transform group-open:rotate-45">+</span>
-              </summary>
-              <div className="space-y-4 px-5 pb-5">
-                <ul className="grid gap-x-4 gap-y-2 sm:grid-cols-2">
-                  {includedItems.map((item) => (
-                    <li key={item} className="flex gap-2 text-sm leading-6">
-                      <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-[var(--jamoko-teal)]" aria-hidden="true" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="text-sm leading-6">Shops, komplexe Buchungssysteme, individuelle Web-Apps, umfangreiche Migrationen und laufende Betreuung besprechen wir separat.</p>
-              </div>
-            </details>
           </div>
         </div>
       </section>
