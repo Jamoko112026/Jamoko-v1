@@ -169,12 +169,18 @@
   .goldButton { background: ButtonFace; color: ButtonText; border: 1px solid ButtonText; }
 }
 
-/* Illustrative service photography; real client imagery stays in projects. */
+/* Documented client photographs with visible provenance. */
 .serviceMedia {
   position: relative;
   aspect-ratio: 8 / 5;
-  margin-bottom: 1.375rem;
   overflow: hidden;
   background: #193438;
 }
 .serviceMedia img { object-fit: cover; object-position: center; }
+.serviceFigure { margin: 0 0 1.375rem; }
+.serviceFigure figcaption {
+  margin-top: .625rem;
+  color: var(--jamoko-text-dim);
+  font-size: .75rem;
+  line-height: 1.6;
+}
