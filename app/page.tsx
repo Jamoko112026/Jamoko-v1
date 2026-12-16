@@ -28,9 +28,12 @@ function ServicesSection() {
           <article className={styles.serviceWebsite}>
             <p className={styles.index}>01 / Sichtbar werden</p>
             <h3>Websites &amp;<br />digitale Sichtbarkeit</h3>
-            <div className={styles.serviceMedia}>
-              <Image src="/startseite/website.webp" alt="" fill sizes="(min-width: 1440px) 635px, (min-width: 768px) 46vw, 100vw" />
-            </div>
+            <figure className={styles.serviceFigure}>
+              <div className={styles.serviceMedia}>
+                <Image src="/ard/case-study/halle-1280.webp" alt="Werkstatthalle des Altonaer Reifendienstes mit Hebebühne, Felgen und Reifen" fill sizes="(min-width: 1440px) 630px, (min-width: 768px) 48vw, 92vw" />
+              </div>
+              <figcaption>Einblick beim Altonaer Reifendienst · Hamburg-Altona</figcaption>
+            </figure>
             <p>Wir bauen neue Websites und verbessern bestehende: vom ersten Klick bis zur Anfrage im richtigen Postfach.</p>
             <Link className={styles.textLink} href="/mini-site#bestehende-website">Bestehende Website verbessern <ArrowRight size={19} aria-hidden="true" /></Link>
             <Link className={styles.textLink} href="/mini-site#neue-website">Neue Website ansehen <ArrowRight size={19} aria-hidden="true" /></Link>
@@ -42,9 +45,12 @@ function ServicesSection() {
           <article id="digitalbegleitung" className={styles.serviceDigital}>
             <p className={styles.index}>02 / Klarheit gewinnen</p>
             <h3>Digitalbegleitung</h3>
-            <div className={styles.serviceMedia}>
-              <Image src="/startseite/begleitung.webp" alt="" fill sizes="(min-width: 1440px) 635px, (min-width: 768px) 46vw, 100vw" />
-            </div>
+            <figure className={styles.serviceFigure}>
+              <div className={styles.serviceMedia}>
+                <Image src="/ard/case-study/werkzeugwand-1280.webp" alt="Mit Reifen bestücktes Lagerregal beim Altonaer Reifendienst" fill sizes="(min-width: 1440px) 550px, (min-width: 768px) 42vw, 92vw" />
+              </div>
+              <figcaption>Alltag im Betrieb · Altonaer Reifendienst, Hamburg-Altona</figcaption>
+            </figure>
             <p>Wir vereinfachen Anfragen, Kalender und Ablagen, damit dein Team den Alltag selbst im Griff behält.</p>
             <div id="digital-check" className={styles.check}>
               <Link className={styles.goldButton} href="/kontakt">Digital-Check anfragen <ArrowRight size={18} aria-hidden="true" /></Link>
