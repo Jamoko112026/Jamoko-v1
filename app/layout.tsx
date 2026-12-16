@@ -10,26 +10,29 @@ import { themeInitScript } from "@/components/landing/theme";
 export const metadata: Metadata = {
   metadataBase: new URL("https://jamoko.de"),
   manifest: "/site.webmanifest",
+  icons: {
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   title: {
-    default: "JaMoKo – Websites & Digitalbegleitung",
+    default: "JaMoKo – Websites & Digitalbegleitung in Hamburg",
     template: "%s · JaMoKo",
   },
   description:
-    "Websites, digitale Sichtbarkeit und Digitalbegleitung für lokale Unternehmen. Wir hören zu, ordnen und finden Lösungen, die zu deinem Alltag passen.",
+    "Wir erstellen und verbessern Websites für kleine Unternehmen in Hamburg und helfen dir, Anfragen, Kalender und E-Mails im Alltag sinnvoll zu verbinden.",
   openGraph: {
-    title: "JaMoKo – Websites & Digitalbegleitung",
+    title: "JaMoKo – Websites & Digitalbegleitung in Hamburg",
     description:
-      "Websites, digitale Sichtbarkeit und Digitalbegleitung für lokale Unternehmen. Wir hören zu, ordnen und finden Lösungen, die zu deinem Alltag passen.",
+      "Wir erstellen und verbessern Websites für kleine Unternehmen in Hamburg und helfen dir, Anfragen, Kalender und E-Mails im Alltag sinnvoll zu verbinden.",
     url: "https://jamoko.de",
     siteName: "JaMoKo",
     locale: "de_DE",
     type: "website",
     images: [
       {
-        url: "/og-image.png",
+        url: "/jamoko-vorschau-2026.jpg",
         width: 1200,
         height: 630,
-        alt: "JaMoKo – Websites & Digitalbegleitung",
+        alt: "JaMoKo – Websites & Digitalbegleitung in Hamburg",
       },
     ],
   },

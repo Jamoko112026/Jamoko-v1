@@ -7,25 +7,11 @@ import { StructuredData, homePageJsonLd } from "./structured-data";
 import styles from "./Home.module.css";
 
 export const metadata: Metadata = {
-  title: { absolute: "JaMoKo – Websites & Digitalbegleitung" },
+  title: { absolute: "JaMoKo – Websites & Digitalbegleitung in Hamburg" },
   description:
-    "Websites, digitale Sichtbarkeit und Digitalbegleitung für lokale Unternehmen. Wir hören zu, ordnen und finden Lösungen, die zu deinem Alltag passen.",
+    "Wir erstellen und verbessern Websites für kleine Unternehmen in Hamburg und helfen dir, Anfragen, Kalender und E-Mails im Alltag sinnvoll zu verbinden.",
   alternates: {
     canonical: "https://jamoko.de",
-  },
-  openGraph: {
-    title: "JaMoKo – Websites & Digitalbegleitung",
-    description:
-      "Websites, digitale Sichtbarkeit und Digitalbegleitung für lokale Unternehmen. Wir hören zu, ordnen und finden Lösungen, die zu deinem Alltag passen.",
-    url: "https://jamoko.de",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "JaMoKo – Websites & Digitalbegleitung",
-      },
-    ],
   },
 };
 

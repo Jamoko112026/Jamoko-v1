@@ -9,9 +9,9 @@ interface SEOProps {
 }
 
 export default function SEO({
-  title = "JaMoKo – Ruhige Mini-Websites für lokale Betriebe",
-  description = "Ruhige Mini-Websites für lokale Betriebe. Klar. Persönlich. Wirksam. Digitale Präsenz ohne Stress.",
-  image = "/og-image-v2.png",
+  title = "JaMoKo – Websites & Digitalbegleitung in Hamburg",
+  description = "Wir erstellen und verbessern Websites für kleine Unternehmen in Hamburg und helfen dir, Anfragen, Kalender und E-Mails im Alltag sinnvoll zu verbinden.",
+  image = "/jamoko-vorschau-2026.jpg",
   url = "https://jamoko.de",
   noIndex = false,
 }: SEOProps) {

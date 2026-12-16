@@ -16,10 +16,10 @@ export const metadata: Metadata = {
     url: "https://jamoko.de/datenschutz",
     images: [
       {
-        url: "/og-image-v2.png",
+        url: "/jamoko-vorschau-2026.jpg",
         width: 1200,
         height: 630,
-        alt: "JaMoKo Datenschutz",
+        alt: "JaMoKo – Websites & Digitalbegleitung in Hamburg",
       },
     ],
   },
