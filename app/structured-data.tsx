@@ -7,7 +7,7 @@ const serviceId = `${siteUrl}/#jamoko-website-service`;
 const digitalServiceId = `${siteUrl}/#digitalbegleitung-service`;
 
 const siteDescription =
-  "JaMoKo begleitet lokale Unternehmen mit Websites, digitaler Sichtbarkeit und Digitalbegleitung. Persönlich und verständlich – mit Lösungen, die zum Arbeitsalltag passen.";
+  "Wir erstellen und verbessern Websites für kleine Unternehmen in Hamburg und helfen dir, Anfragen, Kalender und E-Mails im Alltag sinnvoll zu verbinden.";
 
 const areaServed = [
   {
@@ -48,7 +48,7 @@ export const siteJsonLd = {
       name: "JaMoKo",
       url: siteUrl,
       logo: `${siteUrl}/favicon-512.png`,
-      image: `${siteUrl}/og-image-v2.png`,
+      image: `${siteUrl}/jamoko-vorschau-2026.jpg`,
       email: "moin@jamoko.de",
       telephone: "+49 176 82032127",
       description: siteDescription,
@@ -105,9 +105,9 @@ export const homePageJsonLd = {
       "@type": "WebPage",
       "@id": `${siteUrl}/#webpage`,
       url: siteUrl,
-      name: "JaMoKo – Websites & Digitalbegleitung",
+      name: "JaMoKo – Websites & Digitalbegleitung in Hamburg",
       description:
-        "Websites, digitale Sichtbarkeit und Digitalbegleitung für lokale Unternehmen. Gemeinsam verstehen, sortieren, entscheiden und umsetzen.",
+        "Wir erstellen und verbessern Websites für kleine Unternehmen in Hamburg und helfen dir, Anfragen, Kalender und E-Mails im Alltag sinnvoll zu verbinden.",
       inLanguage: "de-DE",
       isPartOf: {
         "@id": websiteId,
@@ -121,7 +121,7 @@ export const homePageJsonLd = {
       ],
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: `${siteUrl}/og-image-v2.png`,
+        url: `${siteUrl}/jamoko-vorschau-2026.jpg`,
       },
     },
     {
