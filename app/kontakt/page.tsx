@@ -57,6 +57,20 @@ export default function ContactPage() {
                 >
                   moin@jamoko.de
                 </a>
+                <a
+                  href="tel:+491605946574"
+                  className="mt-3 block text-[var(--jamoko-gold)] underline-offset-4 hover:underline"
+                >
+                  +49 160 5946574
+                </a>
+                <a
+                  href="https://wa.me/491605946574"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 block text-[var(--jamoko-gold)] underline-offset-4 hover:underline"
+                >
+                  WhatsApp schreiben
+                </a>
                 <p className="mt-3 text-calm-muted">
                   Antwort persönlich und ohne Verkaufsdruck.
                 </p>

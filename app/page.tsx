@@ -98,7 +98,7 @@ function ContactSection() {
         </div>
         <a className={styles.email} href="mailto:moin@jamoko.de">moin@jamoko.de <ArrowRight aria-hidden="true" /></a>
         <div className={styles.contactMeta}>
-          <a href="https://wa.me/4917682032127" target="_blank" rel="noopener noreferrer">WhatsApp schreiben</a><a href="tel:017682032127">0176 8203 2127</a><p>Das erste Kennenlernen dauert etwa 15 Minuten und ist kostenlos.</p>
+          <a href="https://wa.me/491605946574" target="_blank" rel="noopener noreferrer">WhatsApp schreiben</a><a href="tel:+491605946574">0160 5946574</a><p>Das erste Kennenlernen dauert etwa 15 Minuten und ist kostenlos.</p>
         </div>
         <div className={styles.serviceLinks} aria-label="Digitale Werkzeuge">
           <Link href="/digital-kompass">Digital-Kompass öffnen <ArrowRight size={17} aria-hidden="true" /></Link>

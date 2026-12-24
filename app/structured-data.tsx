@@ -50,7 +50,7 @@ export const siteJsonLd = {
       logo: `${siteUrl}/favicon-512.png`,
       image: `${siteUrl}/jamoko-vorschau-2026.jpg`,
       email: "moin@jamoko.de",
-      telephone: "+49 176 82032127",
+      telephone: "+49 160 5946574",
       description: siteDescription,
       slogan: "Erst Mensch, dann Marke, dann Mechanik.",
       founder: {
@@ -67,7 +67,7 @@ export const siteJsonLd = {
         "@type": "ContactPoint",
         contactType: "Kundenanfragen",
         email: "moin@jamoko.de",
-        telephone: "+49 176 82032127",
+        telephone: "+49 160 5946574",
         areaServed: "DE",
         availableLanguage: "de-DE",
       },

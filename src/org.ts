@@ -6,7 +6,7 @@ export const ORG = {
   city: "Hamburg",
   country: "Deutschland",
   email: "moin@jamoko.de",
-  phone: "+49 176 82032127",
+  phone: "+49 160 5946574",
   website: "https://jamoko.de",
   vat: "" // USt-ID, sobald vorhanden ergänzen
 };

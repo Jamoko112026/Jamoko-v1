@@ -128,11 +128,11 @@ export default function MoPage() {
               moin@jamoko.de
             </a>
             <a
-              href="tel:+4917682032127"
+              href="tel:+491605946574"
               className="inline-flex items-center justify-center gap-3 rounded-full border border-[#001821]/25 px-7 py-4 text-sm font-semibold text-[#001821] transition hover:border-[#001821]/50"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
-              0176 82032127
+              0160 5946574
             </a>
           </div>
         </div>
