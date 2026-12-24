@@ -126,7 +126,7 @@ export default function FooterGlass() {
                 {ORG.email}
               </a>
               <a
-                href="tel:+4917682032127"
+                href="tel:+491605946574"
                 className="flex items-start gap-3 text-sm text-white/55 transition hover:text-white"
               >
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#E5C58B]" />

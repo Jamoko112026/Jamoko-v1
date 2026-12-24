@@ -8,7 +8,7 @@ const contact = {
   zip: "22299",
   city: "Hamburg",
   email: "moin@jamoko.de",
-  phone: "+49 176 82032127",
+  phone: "+49 160 5946574",
 };
 
 const footerNavItems = [
@@ -60,7 +60,7 @@ export function Footer() {
             <p className={styles.footerLabel}>Direkt erreichbar</p>
             <address>
               <a href={`mailto:${contact.email}`}><Mail size={18} aria-hidden="true" />{contact.email}</a>
-              <a href="tel:+4917682032127"><Phone size={18} aria-hidden="true" />{contact.phone}</a>
+              <a href="tel:+491605946574"><Phone size={18} aria-hidden="true" />{contact.phone}</a>
               <p>{contact.zip} {contact.city}</p>
             </address>
             <div className={styles.social}>{socialItems.map(({label,href,icon:Icon}) => <a key={href} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}><Icon size={19} aria-hidden="true" /></a>)}</div>

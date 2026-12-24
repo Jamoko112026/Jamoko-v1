@@ -97,11 +97,11 @@ export default function ImpressumPage() {
                 moin@jamoko.de
               </a>
               <a
-                href="tel:+4917682032127"
+                href="tel:+491605946574"
                 className="flex items-center gap-3 text-jamoko-text-dim transition hover:text-jamoko-text"
               >
                 <Phone className="h-4 w-4" aria-hidden="true" />
-                +49 176 82032127
+                +49 160 5946574
               </a>
               <a
                 href="https://jamoko.de"

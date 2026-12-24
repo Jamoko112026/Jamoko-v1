@@ -162,7 +162,7 @@ export default function JamokoWebsitePage() {
         </p>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <a
-            href="https://wa.me/4917682032127"
+            href="https://wa.me/491605946574"
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#E5C58B] px-6 py-3 text-center text-sm font-semibold text-[#001821] transition hover:-translate-y-0.5 hover:bg-[#efd49f]"
           >
             <MessageCircle className="h-4 w-4 shrink-0" aria-hidden="true" />

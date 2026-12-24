@@ -53,7 +53,7 @@ export default function ContactSection() {
 
         <div className="relative mt-10 flex flex-col gap-4 border-t border-[#001821]/15 pt-7 text-sm text-[#001821]/60 sm:flex-row sm:items-center sm:gap-8">
           <a
-            href="https://wa.me/4917682032127"
+            href="https://wa.me/491605946574"
             target="_blank"
             rel="noopener noreferrer"
             className="transition hover:text-[#001821]"
@@ -61,11 +61,11 @@ export default function ContactSection() {
             WhatsApp schreiben
           </a>
           <a
-            href="tel:017682032127"
+            href="tel:+491605946574"
             className="flex items-center gap-2 transition hover:text-[#001821]"
           >
             <Phone className="h-4 w-4" aria-hidden="true" />
-            0176 8203 2127
+            0160 5946574
           </a>
           <span className="sm:ml-auto">
             Antwort meist innerhalb von 24 Stunden
