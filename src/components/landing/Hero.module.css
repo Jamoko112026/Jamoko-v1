@@ -119,14 +119,29 @@
 
 .media {
   position: relative;
-  aspect-ratio: 2.05;
+  aspect-ratio: 16 / 9;
   background: #14303b;
 }
 
 .photo {
   object-fit: cover;
-  object-position: 50% 54%;
+  object-position: 50% 65%;
 }
+
+.visual { min-width: 0; }
+.localScene {
+  margin: 0 0 1rem;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: .8rem;
+}
+.photoCaption {
+  padding: .65rem 1rem;
+  color: var(--jamoko-text-dim);
+  font-size: .75rem;
+  line-height: 1.6;
+}
+.photoCaption a { text-decoration: underline; text-underline-offset: .2em; }
 
 .caption {
   padding: 1.15rem clamp(1rem, 2.1vw, 1.6rem) 0.75rem;
@@ -178,6 +193,7 @@
 }
 
 @media (max-width: 849px) {
+  .media { aspect-ratio: 4 / 3; }
   .inner {
     grid-template-columns: minmax(0, 1fr);
     max-width: 42rem;

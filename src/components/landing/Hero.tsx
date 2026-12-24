@@ -25,31 +25,39 @@ export function Hero() {
           <Link className={styles.digital} href="#digitalbegleitung">Zur Digitalbegleitung</Link>
         </div>
 
-        <aside className={styles.example} aria-labelledby="hero-example-title">
-          <div className={styles.media}>
-            <Image
-              src="/hero/jamoko-hamburg-hero-v3.png"
-              alt=""
-              fill
-              sizes="(min-width: 1400px) 530px, (min-width: 850px) 40vw, 90vw"
-              className={styles.photo}
-            />
-          </div>
-          <div className={styles.caption}>
-            <p className={styles.exampleLabel}>Aus der Praxis · Hausmeisterservice</p>
-            <p id="hero-example-title" className={styles.exampleTitle}>Zwei Termine, zwei Wege.</p>
-          </div>
-          <dl className={styles.routes}>
-            <div className={styles.route}>
-              <dt><Phone size={19} aria-hidden="true" /> Rückruf</dt>
-              <dd>15 Minuten · direkt buchbar</dd>
+        <div className={styles.visual}>
+          <figure className={styles.localScene}>
+            <div className={styles.media}>
+              <Image
+                src="/ard/case-study/graffiti-garage-aussenansicht-1448.webp"
+                alt="Graffiti-Fassade und geöffnete Garage des Altonaer Reifendienstes in Hamburg-Altona"
+                fill
+                preload
+                sizes="(min-width: 1400px) 530px, (min-width: 850px) 40vw, (min-width: 768px) 670px, 90vw"
+                className={styles.photo}
+              />
             </div>
-            <div className={styles.route}>
-              <dt><CalendarDays size={20} aria-hidden="true" /> Besichtigung</dt>
-              <dd>30 Minuten · persönlich bestätigt</dd>
+            <figcaption className={styles.photoCaption}>
+              <Link href="/projekte/altonaer-reifendienst">Kundenprojekt · Altonaer Reifendienst, Hamburg-Altona</Link>
+            </figcaption>
+          </figure>
+          <aside className={styles.example} aria-labelledby="hero-example-title">
+            <div className={styles.caption}>
+              <p className={styles.exampleLabel}>Aus der Praxis · Hausmeisterservice</p>
+              <p id="hero-example-title" className={styles.exampleTitle}>Zwei Termine, zwei Wege.</p>
             </div>
-          </dl>
-        </aside>
+            <dl className={styles.routes}>
+              <div className={styles.route}>
+                <dt><Phone size={19} aria-hidden="true" /> Rückruf</dt>
+                <dd>15 Minuten · direkt buchbar</dd>
+              </div>
+              <div className={styles.route}>
+                <dt><CalendarDays size={20} aria-hidden="true" /> Besichtigung</dt>
+                <dd>30 Minuten · persönlich bestätigt</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
       </div>
     </section>
   );
